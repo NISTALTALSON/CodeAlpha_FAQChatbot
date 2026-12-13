@@ -1,0 +1,17 @@
+[
+ {"q": "What is phishing?", "a": "Phishing is a message that pretends to be from someone you trust, to trick you into giving up passwords or money. Check the sender and the link before you click."},
+ {"q": "How do I create a strong password?", "a": "Use a long, unique passphrase for every account and store them in a password manager."},
+ {"q": "What is two-factor authentication?", "a": "A second proof of identity, such as an app code or security key, asked for after your password."},
+ {"q": "What is malware?", "a": "Software made to harm or misuse a device, including viruses, trojans, spyware and ransomware."},
+ {"q": "What is ransomware?", "a": "Malware that locks or encrypts your files and demands payment. Offline backups are your best protection."},
+ {"q": "What does a firewall do?", "a": "A firewall filters network traffic using rules, blocking connections that are not allowed."},
+ {"q": "What is a VPN?", "a": "A VPN encrypts traffic between your device and the VPN server. It does not make you fully anonymous."},
+ {"q": "Is public Wi-Fi safe?", "a": "Treat it as untrusted. Use HTTPS sites, avoid unknown networks and consider a VPN."},
+ {"q": "What is encryption?", "a": "Turning readable data into scrambled data that only someone with the right key can read."},
+ {"q": "What is social engineering?", "a": "Manipulating people, not machines, into revealing information or granting access."},
+ {"q": "What should I do if my account is hacked?", "a": "Change the password from a clean device, sign out other sessions, turn on two-factor authentication and contact the provider."},
+ {"q": "Why should I update my software?", "a": "Updates fix security holes that attackers already know about."},
+ {"q": "How often should I back up my data?", "a": "Back up important files regularly, ideally automatically, and keep one copy offline."},
+ {"q": "What is penetration testing?", "a": "An authorised simulated attack that finds weaknesses before real attackers do."},
+ {"q": "What is a DDoS attack?", "a": "Many machines flood a service with traffic so real users cannot reach it."}
+]
